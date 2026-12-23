@@ -7,6 +7,8 @@ A terminal chat for [Ollama](https://ollama.com) models that can also run comman
 - Messages are saved to disk as the conversation goes.
 - Everything is in one file, `model_handler.py`.
 
+**This can be applied to any Ollama Models**
+
 ## Requirements
 
 - Linux
